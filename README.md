@@ -1,4 +1,4 @@
 Recent blog posts:
-- [Building a Runtime with QuickJS](https://healeycodes.com/building-a-runtime-with-quickjs)
-- [Counting Words at SIMD Speed](https://healeycodes.com/counting-words-at-simd-speed)
-- [Optimizing My Disk Usage Program](https://healeycodes.com/optimizing-my-disk-usage-program)
+- [Introducing the World's Strongest Sokoban Solver](http://healeycodes.com/introducing-the-worlds-strongest-sokoban-solver)
+- [The Math Behind Counter-Strike Surfing](http://healeycodes.com/the-math-behind-counter-strike-surfing)
+- [Decompiling Fast Food Tycoon 2: Drawing the World](http://healeycodes.com/decompiling-fast-food-tycoon-2-drawing-the-world)
